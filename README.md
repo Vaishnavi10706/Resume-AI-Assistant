@@ -19,7 +19,7 @@ It is an AI powered Resume Assistant that allows users to upload a PDF resume an
 - AI answers only from the uploaded resume
 - Stores resume information in MySQL
 - Saves chat history for every uploaded resume
-- Responsive React + Tailwind CSS interface
+- Responsive React and Tailwind CSS interface
 - Fully deployed using cloud services
 
 ---
@@ -52,7 +52,7 @@ React + Tailwind CSS (Vercel)
 
 - Python
 - Flask
-- Flask-CORS
+- Flask CORS
 - PyMuPDF
 
 ### AI
