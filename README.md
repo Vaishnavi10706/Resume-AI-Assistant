@@ -51,9 +51,9 @@ React + Tailwind CSS (Vercel)
 ### Backend
 
 - Python
+- PyMuPDF
 - Flask
 - Flask CORS
-- PyMuPDF
 
 ### AI
 
@@ -128,7 +128,6 @@ DB_USER=your_username
 DB_PASSWORD=your_password
 DB_NAME=resume_ai_assistant
 DB_SSL=false
-
 GEMINI_API_KEY=your_api_key
 ```
 
